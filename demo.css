@@ -1,0 +1,33 @@
+/*
+1. tại thư mục gốc của dự án, tạo 1 file có định dạng mở rộng .css
+2. trong file HTML, tại thẻ head, sử dụng thẻ link để liên kết 2 file với nhau
+*/
+.box{
+    background-color: red;
+    color: white;
+}
+
+.heading-3{
+    color: blue !important;
+}
+
+.button{
+    height: 40px;
+    min-width: 80px;
+    background-color: blue;
+    color: white;
+    border-radius: 8px;
+}
+
+.button:hover{
+    background-color: red;
+    cursor: pointer;
+}
+
+.button:focus{
+    background-color: brown;
+}
+
+.button:active{
+    background-color: aqua;
+}
